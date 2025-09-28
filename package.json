@@ -26,3 +26,12 @@
     "vite": "^5.4.2"
   }
 }
+
+
+git init
+git add .
+git commit -m "Space Travel: initial implementation"
+git branch -M main
+git remote add origin https://github.com/amirinaeem/Space_Travel_Project.git
+git push -u origin main
+
